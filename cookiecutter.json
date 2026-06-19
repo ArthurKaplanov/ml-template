@@ -1,0 +1,15 @@
+{
+    "project_name": "Cookiecutter Example",
+    "cookiecutter.description": "New ML project",
+    "main_script_name": "main.py",  
+    "project_slug": "{{ cookiecutter.project_name.lower().replace(' ', '-') }}",
+    "package_name": "{{ cookiecutter.project_slug }}",
+    "author": "Arthur Kaplanov",
+    "python_version": "3.13",
+    "python_target_version": "py313",
+    "use_mlflow": ["yes", "no"],
+    "use_docker": ["yes", "no"],
+    "use_spark": ["no", "yes"],
+    "use_fastapi": ["no", "yes"]
+
+}

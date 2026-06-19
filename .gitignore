@@ -1,0 +1,37 @@
+.venv
+venv
+setup.py
+
+---
+
+## 7. `.gitignore`
+
+```gitignore
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data and models
+data/raw/*
+data/interim/*
+data/processed/*
+models/*
+
+# Keep empty dirs
+!data/raw/.gitkeep
+!data/interim/.gitkeep
+!data/processed/.gitkeep
+!models/.gitkeep
+
+# Reports artifacts
+reports/figures/*
+
+# OS / IDE
+.DS_Store
+.vscode/
+.idea/
